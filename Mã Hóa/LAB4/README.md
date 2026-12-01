@@ -6,7 +6,7 @@
 **MSSV:** 1150080003  
 **Lớp:** 11_THMT  
 **Môn học:** An toàn và bảo mật hệ thống thông tin  
-**Video thực hành:** *gg*  
+**Video thực hành:** *https://youtu.be/vSIIn7e4Bmo*  
 
 ## 2. Môi trường và công cụ thực hành
 
